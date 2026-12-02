@@ -1,0 +1,55 @@
+.esp-member-export-action {
+    align-self: center;
+    margin-top: 8px;
+}
+
+.esp-member-export {
+    max-width: 760px;
+    margin: 16px auto 0;
+    padding-top: 12px;
+    border-top: 1px solid #dcdcde;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.esp-member-export .esp-member-export-scope {
+    margin: 0;
+    color: #50575e;
+}
+
+.esp-member-export .esp-member-export-status {
+    margin: 10px 0 0;
+    color: #263238;
+    font-weight: 600;
+}
+
+.esp-member-export .esp-member-export-status:empty {
+    margin: 0;
+}
+
+.esp-member-export .esp-member-export-error {
+    margin: 10px 0 0;
+    color: #b32d2e;
+}
+
+.esp-member-export-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.esp-member-export-controls > :not([hidden]) {
+    margin-top: 10px;
+}
+
+/* Estatik's button display rules must not override native hidden state. */
+.esp-member-export [hidden] {
+    display: none !important;
+}
+
+#esp-member-export-button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}

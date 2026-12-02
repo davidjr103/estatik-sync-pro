@@ -4,7 +4,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 final class Estatik_SyncPro {
-    const VERSION = '1.1.9';
+    const VERSION = '1.2.0';
     const OPTION_DEBUG_ENABLED = 'estatik_syncpro_debug_enabled';
     const OPTION_DEBUG_LOG_HTTP = 'estatik_syncpro_debug_log_http';
     const DEBUG_LOG_FILE = 'estatik-syncpro-debug.log';
@@ -47,6 +47,9 @@ final class Estatik_SyncPro {
     }
 
     public function register_hooks() {
+        $member_exporter = new Estatik_SyncPro_Member_Exporter();
+        $member_exporter->register_hooks();
+
         add_action( 'admin_menu', array( $this, 'register_settings_page' ) );
         add_action( 'admin_init', array( $this, 'register_settings' ) );
         add_action( 'admin_post_estatik_syncpro_clear_debug_log', array( $this, 'handle_clear_debug_log' ) );
